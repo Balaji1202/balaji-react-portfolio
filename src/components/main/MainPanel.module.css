@@ -1,0 +1,23 @@
+.main-panel {
+  display: flex;
+  flex-direction: column;
+}
+.main-content {
+  background-color: var(--theme-base-body);
+  transition: 0.5s;
+  margin-bottom: 5rem;
+}
+.header-image {
+  width: 100%;
+}
+.main-col-wrap {
+  display: none;
+}
+@media (max-width: 839px) {
+  .main-col-wrap {
+    display: block;
+  }
+  .main-content {
+    margin-bottom: 3rem;
+  }
+}

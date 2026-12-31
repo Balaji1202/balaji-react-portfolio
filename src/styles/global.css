@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Ubuntu,
+    'Helvetica Neue',
+    sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  scrollbar-width: none;
+}
+
+:root {
+  font-size: 1em;
+  /*  */
+  --light-theme-body: white;
+  --light-theme-text: #14171a;
+  /*  */
+  --dark-theme-body: #121212;
+  --dark-theme-text: rgba(255, 255, 255, 0.9);
+  /*  */
+  --light-theme-hover: rgba(29, 161, 242, 0.1);
+  --dark-theme-hover: rgba(29, 161, 242, 0.3);
+  /*  */
+  --shadow-header-light:
+    0 10px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19) !important;
+  --shadow-header-dark:
+    0 10px 16px 0 rgba(250, 250, 250, 0.2), 0 6px 20px 0 rgba(250, 250, 250, 0.19) !important;
+  /*  */
+  --tweet-light-theme-hover: rgb(245, 248, 250);
+  --tweet-dark-theme-hover: rgba(21, 24, 28);
+  /*  */
+  --extras-light-theme-box: rgb(230, 236, 240);
+  --extras-dark-theme-box: rgb(32, 35, 39);
+  /*  */
+  --extras-light-theme-content: rgb(245, 248, 250);
+  --extras-dark-theme-content: #15181c;
+  /*  */
+  --theme-base-body: var(--light-theme-body);
+  --theme-base-text: var(--light-theme-text);
+  --theme-base-hover: var(--light-theme-hover);
+  --shadow-header-theme: var(--shadow-header-light);
+  --tweet-theme-hover: var(--tweet-light-theme-hover);
+  --extras-theme-box: var(--extras-light-theme-box);
+  --extras-theme-content: var(--extras-light-theme-content);
+  --accent: rgb(29, 161, 242);
+  --accent-hover: rgb(26, 145, 218);
+  --muted-text: rgb(101, 119, 134);
+}
+
+/* The UI store sets data-theme on <html>. */
+:root[data-theme='dark'] {
+  --theme-base-body: var(--dark-theme-body);
+  --theme-base-text: var(--dark-theme-text);
+  --theme-base-hover: var(--dark-theme-hover);
+  --tweet-theme-hover: var(--tweet-dark-theme-hover);
+  --extras-theme-box: var(--extras-dark-theme-box);
+  --extras-theme-content: var(--extras-dark-theme-content);
+  color-scheme: dark;
+}
+
+@media (max-width: 350px) {
+  :root {
+    font-size: 0.94em;
+  }
+}
+
+@media (max-width: 300px) {
+  :root {
+    font-size: 0.91em;
+  }
+}
+
+@media (max-width: 250px) {
+  :root {
+    font-size: 0.88em;
+  }
+}
+
+html {
+  width: 100vw;
+}
+
+body {
+  background-color: var(--theme-base-body);
+  font-size: 1.5rem;
+  transition: 0.5s;
+}
+
+.svg-theme-text {
+  fill: var(--theme-base-text);
+  transition: 0.5s;
+}
+
+.svg-theme-background {
+  fill: var(--theme-base-body);
+  transition: 0.5s;
+}
+
+.svg-theme-active {
+  fill: rgb(29, 161, 242);
+  transition: 0.5s;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}
+
+/* Buttons that keep the original look of the links they replace. */
+.plain-button {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

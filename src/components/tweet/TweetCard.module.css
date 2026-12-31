@@ -1,0 +1,27 @@
+.tweet-container-wrapper {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: 0.5s;
+  border-bottom: 1px solid rgba(101, 119, 134, 0.3);
+}
+.tweet-container-wrapper:hover {
+  background-color: var(--tweet-theme-hover);
+  transition: 0.5s;
+}
+.tweet-container {
+  padding: 1rem 0.5rem;
+  color: var(--theme-base-text);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+}
+.event-container {
+  padding: 0 0.8rem;
+  width: 100%;
+}
+.event-description {
+  font-size: 16px;
+  line-height: 1.5rem;
+}

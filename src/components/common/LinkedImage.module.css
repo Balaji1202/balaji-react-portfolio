@@ -1,0 +1,16 @@
+.tweet-image-container {
+  display: flex;
+  justify-content: center;
+}
+.event-image {
+  width: 100%;
+  height: auto;
+  box-shadow: var(--shadow-header-theme);
+  border-radius: 10px;
+}
+.event-image-bottom {
+  margin-top: 1.5rem;
+}
+.event-image-top {
+  margin-bottom: 1.5rem;
+}

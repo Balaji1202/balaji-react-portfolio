@@ -1,0 +1,14 @@
+.disclaimer-text {
+  font-size: 13px;
+  color: rgb(101, 119, 134);
+  padding: 1rem 0 0 0.5rem;
+  line-height: 1.3rem;
+  width: 100%;
+}
+.footer-note {
+  margin-top: 0.5rem;
+}
+.disclaimer-anchor {
+  text-decoration: none;
+  color: rgb(29, 161, 242);
+}
