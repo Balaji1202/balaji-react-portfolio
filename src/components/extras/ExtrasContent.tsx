@@ -20,7 +20,8 @@ export function ExtrasContent({ title, content, tags, links }: ExtrasContentProp
       {tags && (
         <>
           <TagIcon />
-          <span className={styles.projectSubText}>{tags}</span>
+          {/* Spaces kept from the original design: one between the tag icon and the text. */}
+          <span className={styles.projectSubText}>{` ${tags} `}</span>
         </>
       )}
       <LinkList links={links} />
