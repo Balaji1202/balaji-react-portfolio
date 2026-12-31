@@ -1,6 +1,8 @@
-# balaji-react-portfolio
+# portfolio-react
 
-The React version of the Twitter-inspired profile sites in [balaji-vue-portfolio](https://github.com/Balaji1202/balaji-vue-portfolio). Both repos build the same two sites from the same configs, so the frameworks can be compared like for like, and this one is the base for new features.
+The React version of the Twitter-inspired profile sites in [portfolio-vue](https://github.com/Balaji1202/portfolio-vue). Both repos build the same two sites from the same configs, so the frameworks can be compared like for like, and this one is the base for new features.
+
+Live: [balajisv-react.netlify.app](https://balajisv-react.netlify.app) and [zourney-react.netlify.app](https://zourney-react.netlify.app). My current site and writing are at [balajisv.vercel.app](https://balajisv.vercel.app).
 
 | Site      | Config                    |
 | --------- | ------------------------- |
