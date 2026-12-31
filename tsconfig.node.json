@@ -18,5 +18,13 @@
       "@site/*": ["./sites/balaji/*"]
     }
   },
-  "include": ["vite.config.ts", "vitest.config.ts", "build/**/*.ts", "sites/**/*.ts"]
+  "include": [
+    "vite.config.ts",
+    "vitest.config.ts",
+    "build/**/*.ts",
+    "e2e/**/*.ts",
+    "playwright.config.ts",
+    "scripts/**/*.ts",
+    "sites/**/*.ts"
+  ]
 }

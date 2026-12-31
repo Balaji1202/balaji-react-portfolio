@@ -47,7 +47,7 @@ export function ContactIcon({ logo }: ContactIconProps) {
     case 'instagram':
       return (
         <svg
-          id="instagram=logo"
+          id="instagram-logo"
           aria-hidden="true"
           className={styles.contactLogo}
           viewBox="0 0 40 40"

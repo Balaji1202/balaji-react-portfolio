@@ -23,7 +23,8 @@ export default defineConfig(({ mode }) => {
       },
     },
     build: {
-      outDir: `dist/${site}`,
+      // Netlify builds one site per deploy and publishes dist/; locally each site gets its own folder.
+      outDir: process.env.NETLIFY === 'true' ? 'dist' : `dist/${site}`,
       emptyOutDir: true,
     },
   };
