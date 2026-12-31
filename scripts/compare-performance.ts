@@ -26,9 +26,8 @@ const LOCAL: Target[] = [
   { site: 'zourney', framework: 'React', url: 'http://localhost:4184/' },
 ];
 
-// Fill these in once the React sites have their own Netlify sites.
 const DEPLOYED: Target[] = [
-  { site: 'balaji', framework: 'Vue', url: 'https://balajisv.netlify.app/' },
+  { site: 'balaji', framework: 'Vue', url: 'https://balajisv-vue.netlify.app/' },
   { site: 'balaji', framework: 'React', url: 'https://balajisv-react.netlify.app/' },
   { site: 'zourney', framework: 'Vue', url: 'https://zourney.netlify.app/' },
   { site: 'zourney', framework: 'React', url: 'https://zourney-react.netlify.app/' },
