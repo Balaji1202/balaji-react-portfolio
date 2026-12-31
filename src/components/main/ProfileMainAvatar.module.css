@@ -4,6 +4,7 @@
 }
 .main-avatar {
   width: 35%;
+  height: auto;
   border-radius: 9999px;
   border: 4px solid white;
 }

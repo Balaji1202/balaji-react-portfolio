@@ -1,5 +1,8 @@
-import { imageUrl, site } from '@/site';
+import { site, siteImage } from '@/site';
 import styles from './ProfileMainAvatar.module.css';
+
+// Width and height let the browser size the avatar before it loads.
+const avatar = siteImage(site.avatar.img);
 
 export function ProfileMainAvatar() {
   return (
@@ -7,7 +10,9 @@ export function ProfileMainAvatar() {
       <div className={styles.avatarWrapper}>
         <img
           className={styles.mainAvatar}
-          src={imageUrl(site.avatar.img)}
+          src={avatar.src}
+          width={avatar.width}
+          height={avatar.height}
           alt={site.profile.name}
         />
       </div>

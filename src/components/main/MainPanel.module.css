@@ -9,6 +9,7 @@
 }
 .header-image {
   width: 100%;
+  height: auto;
 }
 .main-col-wrap {
   display: none;
