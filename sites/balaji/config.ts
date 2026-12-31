@@ -4,12 +4,12 @@ const config = {
   meta: {
     title: 'Balaji SV / Personal Portfolio',
     description:
-      'Balaji Saravanan, frontend engineer at Atomicwork. Work, projects, writing and ways to get in touch, in a Twitter-inspired profile.',
+      'Balaji Saravanan, Senior Founding Frontend Engineer at Atomicwork. Work, projects, writing and ways to get in touch, in a Twitter-inspired profile.',
     themeColor: '#1a91da',
   },
   header: {
     name: 'Balaji Saravanan',
-    subText: 'Software Engineer',
+    subText: 'Senior Founding Frontend Engineer',
     image: 'balaji-hi',
     background: 'header-background',
     logo: {
@@ -23,10 +23,10 @@ const config = {
   profile: {
     name: 'Balaji Saravanan',
     handle: '@heybalajisv',
-    desc: 'Engineering at Atomicwork | Previously at Zoho | Frontend | Typescript | React | Next | Vue',
-    location: 'Bangalore | Chennai | Remote',
-    linkName: 'Bio links',
-    link: 'https://balajisv.bio.link/',
+    desc: 'Senior Founding Frontend Engineer at Atomicwork. I head the frontend for the AI vertical. Ex-Zoho. Writing about frontend and applied AI.',
+    location: 'Bengaluru, India',
+    linkName: 'balajisv.vercel.app',
+    link: 'https://balajisv.vercel.app',
     date: 'Feb 12',
   },
   profileHandler: {
@@ -40,7 +40,7 @@ const config = {
       id: 'about',
       pinnedMsg: 'About',
       eventDate: 'Forever',
-      content: `Passionate about Frontend engineering, Deep tech, Business.<br/><br/>Always curious and don't shy away for asking dumb questions.<br><br>Love to blog, read, and talk about anything on engineering, finance, business.`,
+      content: `I'm a frontend engineer in Bengaluru. At Atomicwork, I head the frontend for the AI vertical: the conversational experience where employees and IT teams get work done with AI Coworkers, and the control plane where IT gives each Coworker its role, skills and permissions and keeps full visibility into what it does.<br/><br/>Before that, I spent four years at Zoho as a frontend engineer on its low-code application platform.<br/><br/>I write about frontend engineering, systems design and applied AI at balajisv.vercel.app.`,
     },
     {
       id: 'work',
@@ -48,40 +48,38 @@ const config = {
       eventDate: 'May, 2023 - Present',
       eventImg: 'atomicwork',
       tweetImgHref: 'https://atomicwork.com/',
-      content: `Working in a team of early engineers to develop and build the very first version of Atomicwork applications. <br/><br>At Atomicwork, we’re leveraging AI to build an ITSM platform that doesn’t make employees feel like they’re going back in time every time they contact IT. Our aim is to not only help IT teams get more work done but also be seen as enablers of innovation and business success.`,
+      content: `Senior Founding Frontend Engineer at Atomicwork. I joined as one of the early engineers and head the frontend for the AI vertical.<br/><br/>I've built across the AI surface: the agent builder and its MCP integrations, streaming chat and generative UI that renders widgets while the model is still responding, voice agent interfaces, and an embeddable chat that brings agents to wherever employees already work.<br/><br/>Alongside that, I set frontend standards and guide a team of engineers on architecture, reviews and delivery.`,
     },
     {
       eventDate: 'May, 2019 - May, 2023',
       eventImg: 'zoho',
       tweetImgHref: 'https://www.youtube.com/watch?v=j-DV1KZZmwc',
-      content: `Earlier to Atomicwork, started my career at Zoho where, I got to work in a large scale web application, used as a low code app by the product users.<br/><br/>
-      Worked and lead on a various modules of the low code application like, a drag and drop Dashboard builder, App Menu Builder effectively enabling our users to create industry ready applications from scratch with low to no code in a very short span of time.`,
+      content: `Before Atomicwork, I spent four years at Zoho, from intern to Member of Technical Staff, on the frontend of its low-code application platform, used by millions.<br/><br/>I worked on modules like the drag-and-drop dashboard builder and the app menu builder, which let users build complete applications with little or no code.`,
     },
     {
       id: 'education',
       pinnedMsg: 'Education',
       eventImg: 'education',
       eventDate: '2016 - 2020',
-      content: `Did my Bachelors in Computer Science and Engineering in Kongu Engineering College, affliated to Anna University, Tamilnadu.`,
+      content: `Bachelor of Engineering in Computer Science at Kongu Engineering College, affiliated to Anna University, Tamil Nadu. CGPA 8.64 / 10.`,
     },
     {
       id: 'experience',
       pinnedMsg: 'Experience',
       eventDate: 'May, 2023 - Present',
-      content: `Software Engineer II at Atomicwork Inc.<br/><br/>Working with a talented pool of engineer delivering high quality outputs in no time to get our very first version of our application reach in the hands of our customers.<br/><br/>Hands-on experience in but not limited to NextJs, ReactJs, Typescript, Devops, and varied development tools
-      and technologies.`,
+      content: `Senior Founding Frontend Engineer at Atomicwork.<br/><br/>As a founding engineer, architected the GenAI platform's core frontend, shipping 30%+ ahead of timelines. Built the agent builder, streaming chat for AI Coworkers on a generative UI framework, an embeddable chat widget, and sub-second voice agent interfaces on LiveKit.<br/><br/>React, Next.js, TypeScript, Zustand, TanStack Query, MCP and LiveKit.`,
     },
     {
       eventDate: 'July, 2020 - May, 2023',
-      content: `Member Technical Staff at Zoho Corporation.<br/><br/>Worked in an interesting and fast paced product as a Front-End Engineer.<br/><br/>Standing in the shoes of a Front-end Software engineer at Zoho to solve and develop features to various problems, with an effort to bring good user experience and solutions to customers.`,
+      content: `Member of Technical Staff at Zoho Corporation.<br/><br/>Shipped frontend features for a low-code platform used by millions, handling over 1M application interactions a day. Cut bundle size by 25% by modernising the frontend with Vue.js and TypeScript, improved client-side stability by 50% with reusable component libraries, and lifted feature adoption by 18% in a quarter.`,
     },
     {
       eventDate: 'July, 2019 - July, 2020',
-      content: `Project Trainee at Zoho Corporation.<br/><br/>Got to train and hone myself in the various Front-end technologies and contributed to a great product in a great team.<br/><br/>Fell in love with front-end technologies.`,
+      content: `Project Trainee at Zoho Corporation.<br/><br/>Trained across frontend technologies and shipped features on the low-code platform. This is where I fell in love with frontend.`,
     },
     {
       eventDate: 'May, 2019 - July, 2019',
-      content: `Summer Intern at Zoho Corporation.<br/><br/>Joined Zoho, the Indian Software giant, as a Summer intern where I spent some beautiful days with..... HTML, CSS, JS, and other front-end tech and tools.<br>Came to know about interesting software engineering and project management process.`,
+      content: `Summer Intern at Zoho Corporation.<br/><br/>Started with HTML, CSS and JavaScript, and learned how software engineering and project management work in a product company.`,
     },
     {
       id: 'projects',
