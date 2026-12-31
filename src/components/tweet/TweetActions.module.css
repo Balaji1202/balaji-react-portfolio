@@ -1,0 +1,115 @@
+.liked {
+  fill: #e0245e !important;
+  transition: fill 0.5s;
+}
+.likednos-active {
+  color: #e0245e !important;
+}
+.retweeted {
+  fill: #17bf63 !important;
+  transition: fill 0.5s;
+}
+.retweetnos-active {
+  color: #17bf63 !important;
+}
+.commented {
+  fill: #1da1f2 !important;
+  transition: fill 0.5s;
+}
+.commentnos-active {
+  color: #1da1f2 !important;
+}
+.event-action-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 1rem;
+}
+.icon-wrapper {
+  padding: 1.6px 8px;
+  cursor: pointer;
+  border-radius: 9999px;
+}
+.event-action-icons {
+  width: 16px;
+  height: 16px;
+  fill: rgb(101, 119, 134);
+}
+.likenos,
+.commentnos,
+.retweetnos {
+  display: inline-block;
+  font-size: 0.95rem;
+  padding: 5px;
+  color: rgb(101, 119, 134);
+}
+/* A changing count slides out one way and the new count slides in from the other side. */
+.count-up-leave-active,
+.count-down-leave-active {
+  transition: transform 75ms;
+}
+.count-up-enter-active,
+.count-down-enter-active {
+  transition: transform 0.3s;
+}
+.count-up-leave-to,
+.count-down-enter-from {
+  transform: translate3d(0, -50px, 0);
+}
+.count-up-enter-from,
+.count-down-leave-to {
+  transform: translate3d(0, 50px, 0);
+}
+.hearts-container,
+.retweet-container,
+.comment-container {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hearts-container,
+.retweet-container,
+.comment-container {
+  cursor: pointer;
+}
+.comment-container:hover > .comment-icon-wrapper {
+  background-color: rgba(29, 161, 242, 0.1);
+  color: rgb(29, 161, 242);
+  transition: 0.5s;
+}
+.retweet-container:hover > .retweet-icon-wrapper {
+  background-color: rgba(23, 191, 99, 0.1);
+  color: rgb(23, 191, 99);
+  transition: 0.5s;
+}
+.hearts-container:hover > .hearts-icon-wrapper {
+  background-color: rgba(224, 36, 94, 0.1);
+  color: rgb(224, 36, 94);
+  transition: 0.5s;
+}
+.comment-container:hover .event-action-icons {
+  fill: rgb(29, 161, 242);
+  transition: 0.5s;
+}
+.retweet-container:hover .event-action-icons {
+  fill: rgb(23, 191, 99);
+  transition: 0.5s;
+}
+.hearts-container:hover .event-action-icons {
+  fill: rgb(224, 36, 94);
+  transition: 0.5s;
+}
+
+.comment-container:hover .commentnos {
+  color: rgb(29, 161, 242);
+  transition: 0.5s;
+}
+.retweet-container:hover .retweetnos {
+  color: rgb(23, 191, 99);
+  transition: 0.5s;
+}
+.hearts-container:hover .likenos {
+  color: rgb(224, 36, 94);
+  transition: 0.5s;
+}

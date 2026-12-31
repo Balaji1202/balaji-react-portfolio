@@ -1,0 +1,64 @@
+.contact-button {
+  padding: 1rem 0;
+  width: 13.5rem;
+}
+.contact-link {
+  /* A button shrinks to its content; the original link filled the column. */
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  cursor: pointer;
+}
+.contact-div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(29, 161, 242);
+  border-radius: 9999px;
+  padding: 0.85rem;
+  text-align: center;
+}
+.contact-div:hover {
+  background-color: rgb(26, 145, 218);
+  transition: 0.5s;
+}
+.contact-text {
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.contact-svg {
+  width: 1.7rem;
+  height: 1.7rem;
+  display: none;
+}
+@media (max-width: 1050px) {
+  .contact-text {
+    display: none;
+    padding: 0;
+    font-size: 0;
+  }
+  .contact-button {
+    width: fit-content;
+  }
+  .contact-div {
+    padding: 0.7rem;
+  }
+  .contact-svg {
+    display: block;
+  }
+}
+@media (max-width: 520px) {
+  .contact-div {
+    padding: 0.5rem;
+  }
+  .contact-button {
+    margin-left: 0;
+    padding: 0;
+  }
+  .contact-svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}

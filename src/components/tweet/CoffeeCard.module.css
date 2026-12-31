@@ -1,0 +1,12 @@
+.svg-column {
+  width: 100%;
+  text-align: center;
+  margin-top: 1rem;
+}
+.coffee-logo {
+  width: 5rem;
+  height: 5rem;
+  fill: var(--theme-base-text);
+  transition: 0.5s;
+  margin-left: auto;
+}

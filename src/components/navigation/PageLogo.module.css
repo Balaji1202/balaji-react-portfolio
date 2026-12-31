@@ -1,0 +1,28 @@
+.main-logo-row {
+  display: inline;
+}
+.main-logo {
+  width: 3.2rem;
+  cursor: pointer;
+  border-radius: 9999px;
+  padding: 0.5rem;
+  padding-top: 0.7rem;
+  margin: 0.1rem 0 0.2rem 0;
+}
+.main-logo:hover {
+  background-color: var(--theme-base-hover);
+  transition: 0.5s;
+}
+.header-avatar-div {
+  padding: 0.3rem;
+}
+.header-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+}
+@media (max-width: 520px) {
+  .main-logo {
+    margin-top: 0.4rem;
+  }
+}

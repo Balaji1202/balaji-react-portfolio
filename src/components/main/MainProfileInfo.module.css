@@ -1,0 +1,96 @@
+.main-profile-info {
+  padding: 0 1rem;
+  color: var(--theme-base-text);
+  overflow: hidden;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(101, 119, 134, 0.3);
+}
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.profile-name-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.profile-name {
+  font-size: 19px;
+  font-weight: bold;
+  padding: 0.1rem;
+  margin-right: 0.2rem;
+}
+.profile-handle {
+  font-size: 15px;
+  padding: 0.1rem;
+  color: rgb(101, 119, 134);
+}
+.profile-position-content {
+  font-size: 15px;
+  padding-top: 0.5rem;
+  line-height: 1.3rem;
+}
+.profile-basic-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  color: rgb(101, 119, 134);
+  font-size: 15px;
+  padding-top: 0.5rem;
+  flex-wrap: wrap;
+}
+.profile-basic-text {
+  padding: 0.5rem;
+}
+.location {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 1rem;
+  cursor: pointer;
+}
+.website {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 1rem;
+  color: rgb(101, 119, 134);
+}
+.bday {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  padding-right: 1rem;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .location:hover,
+  .website:hover,
+  .bday:hover {
+    color: var(--accent);
+    transition: 0.5s;
+  }
+  .location:hover :global(.svg-theme-text),
+  .website:hover :global(.svg-theme-text),
+  .bday:hover :global(.svg-theme-text) {
+    fill: var(--accent);
+  }
+}
+.svg-location {
+  width: 1rem;
+  height: 1.3rem;
+}
+.svg-website-link {
+  width: 1rem;
+  height: 1.3rem;
+}
+.svg-bday-calendar {
+  width: 1rem;
+  height: 1.3rem;
+}

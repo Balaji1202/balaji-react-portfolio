@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="%SITE_THEME_COLOR%" />
+    <meta name="description" content="%SITE_DESCRIPTION%" />
+    <meta property="og:title" content="%SITE_TITLE%" />
+    <meta property="og:description" content="%SITE_DESCRIPTION%" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>%SITE_TITLE%</title>
+  </head>
+  <body>
+    <noscript>This site needs JavaScript enabled to display.</noscript>
+    <div id="app"></div>
+    <!-- Lets Netlify detect the coffee form at deploy time; the app submits it with fetch. -->
+    <form hidden name="coffee-with-me" data-netlify="true" data-netlify-honeypot="bot-field">
+      <input type="text" name="message" />
+      <input type="text" name="contact" />
+      <input type="text" name="bot-field" />
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
